@@ -1,0 +1,36 @@
+{
+    "name": "devdojo/notifications",
+    "description": "In-app database notifications and notification preferences for Laravel applications.",
+    "keywords": ["devdojo", "notifications", "laravel"],
+    "homepage": "https://github.com/devdojo/notifications",
+    "license": "MIT",
+    "type": "library",
+    "version": "0.0.1",
+    "authors": [
+        {
+            "name": "Tony Lea",
+            "email": "tony@devdojo.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2|^8.3|^8.4",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/database": "^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Devdojo\\Notifications\\": "src"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Devdojo\\Notifications\\NotificationsServiceProvider"
+            ]
+        }
+    }
+}
