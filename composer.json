@@ -18,13 +18,30 @@
         "illuminate/support": "^10.0|^11.0|^12.0|^13.0",
         "illuminate/database": "^10.0|^11.0|^12.0|^13.0"
     },
+    "require-dev": {
+        "laravel/pint": "^1.15",
+        "orchestra/testbench": "^10.0",
+        "pestphp/pest": "^3.7",
+        "pestphp/pest-plugin-laravel": "^3.1"
+    },
     "autoload": {
         "psr-4": {
             "Devdojo\\Notifications\\": "src"
         }
     },
+    "autoload-dev": {
+        "psr-4": {
+            "Devdojo\\Notifications\\Tests\\": "tests"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/pest"
+    },
     "config": {
-        "sort-packages": true
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
     },
     "extra": {
         "laravel": {
